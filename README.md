@@ -14,6 +14,12 @@ A pasta `out/` é gerada pela compilação e não é versionada.
 - Cadastro de tarefas comuns e urgentes
 - Busca de tarefa por código
  
+
 ## Autoria
 
 Projeto didático mantido por Macielle Maciel.
+
+## Próximos passos
+
+- Contar tarefas por situação
+- Listar tarefas por responsável
