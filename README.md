@@ -1,6 +1,6 @@
-# # Gestor de Tarefas
+# Gestor de Tarefas
 
-Descrição: Gestor de tarefas urgentes e comuns, desenvolvido em Java.
+Descrição: Descrição: Gestor de tarefas comuns e urgentes para acompanhar o trabalho de uma equipe.
 
 ## Como executar
 
@@ -13,7 +13,6 @@ A pasta `out/` é gerada pela compilação e não é versionada.
 - Cadastro de responsáveis
 - Cadastro de tarefas comuns e urgentes
 - Busca de tarefa por código
- 
 
 ## Autoria
 
